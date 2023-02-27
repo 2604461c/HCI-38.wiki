@@ -1,4 +1,4 @@
---- Interaction Concepts ---
+### Interaction Concepts ###
 
 -----------------------------------------------------------------------------------------------------------------
 • How will users interact – what input and output modalities could be used?
